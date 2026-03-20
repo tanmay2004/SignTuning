@@ -1,0 +1,1 @@
+my-install  ./3-camera-display.bin
